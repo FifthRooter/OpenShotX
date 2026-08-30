@@ -1,3 +1,5 @@
+
+
 # <div style="font-size: 72px;">alpha af, buyer beware</div>
 
 ### openshotX
@@ -89,7 +91,7 @@ HEADS UP! x11 has not been tested/validated at all, as I'm on Wayland
 
 **ocr:**
 - tesseract for text extraction
-- wl-copy on wayland, xclip on x11
+- wl-copy on wayland, arboard on x11
 - **preprocessing pipeline optimized for ui text:**
   - 3x upscaling (lanczos3) for better dpi - tesseract prefers ~300 dpi
   - color inversion for dark-mode uis - tesseract is trained on dark-on-light documents
